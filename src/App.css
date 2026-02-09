@@ -1,0 +1,23 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.bdy{
+  background-color: white;
+  width: 100%;
+  height: 100vw;
+}
+.bdy-dark{
+  background-color: black;
+  width: 100%;
+  height: 100vw;
+}
+.bdy-dark button{
+  background-color: white;
+  color: black;
+}
+.bdy-dark h1 {
+  color: white;
+}
+
